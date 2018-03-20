@@ -1,0 +1,31 @@
+將以下内容添加至 `~/.bashrc` 檔案中：
+```shell
+_gekko() {
+    local cur prev nodes
+    COMPREPLY=()
+    cur="${COMP_WORDS[COMP_CWORD]}"
+    prev="${COMP_WORDS[COMP_CWORD-1]}"
+    nodes=$(if [ -f ~/.gekko ]; then cat ~/.gekko | grep -o "remark: [a-z]*[0-9]*" | awk '{print $2}'; else echo ""; fi)
+
+    case $prev in
+        remove|rm)
+            COMPREPLY=( $(compgen -W "${nodes}" -- ${cur}) )
+            return;;
+        run|rn)
+            COMPREPLY=( $(compgen -W "${nodes}" -- ${cur}) )
+            return;;
+        sense|ss)
+            COMPREPLY=( $(compgen -W "${nodes}" -- ${cur}) )
+            return;;
+        gekko)
+            COMPREPLY=( $(compgen -W "camouflage grip list remove run sense version" -- ${cur}) )
+            return;;
+    esac
+}
+
+complete -o default -F _gekko gekko
+```
+然後執行：
+```shell
+$ source ~/.bashrc
+```
