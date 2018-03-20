@@ -1,0 +1,23 @@
+# 中文
+- [[安裝與卸載]]
+- [[啟用 bash 的 Tab 鍵補全]]
+- [[使用手冊]]
+  1. [[查看 Gekko 版本]]
+  2. [[添加同步忽略項]]
+  3. [[設定同步資訊]]
+  4. [[偵測同步更改]]
+  5. [[進行同步]]
+- [[開放原始碼許可]]
+- [[關於 Gekko]]
+
+# English
+- [[Install & Uninstall]]
+- [[Enable tab-complete]]
+- [[User manual]]
+  1. [[Check for Gekko version]]
+  2. [[Add ignored files & directories]]
+  3. [[Set-up sync connection]]
+  4. [[Check for changes]]
+  5. [[Start synchronization]]
+- [[Open source licenses]]
+- [[About Gekko]]
