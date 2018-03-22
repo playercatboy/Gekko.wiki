@@ -1,0 +1,1 @@
+Select a detailed page form the right sidebar.
