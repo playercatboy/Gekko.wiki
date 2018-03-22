@@ -7,7 +7,7 @@ Alias
 ```shell
 $ gekko ss [Remark] -p [SSH Password]
 ```
-If `-p [SSH Password]` is not specified, you will provide it later.  
+If `-p [SSH Password]` is not specified, you need to provide it later.  
 If you use SSH key as the authentication method, there's no need to add `-p [SSH Password]`
 ## Output
 Gekko will show all the changes will be taken when syncing. Also, Gekko will show the total size needed to upload.
