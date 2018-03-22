@@ -16,7 +16,7 @@
 - [[Enable tab-complete]]
 - [[User manual]]
   1. [[Check for Gekko version]]
-  2. [[Add ignored files & directories]]
+  2. [[Add ignored files and directories]]
   3. [[Set-up sync connection]]
   4. [[List or remove saved connections]]
   5. [[Check for changes]]
