@@ -12,7 +12,7 @@
 - [[關於 Gekko]]
 
 # English
-- [[Install & Uninstall]]
+- [[Install and Uninstall]]
 - [[Enable tab-complete]]
 - [[User manual]]
   1. [[Check for Gekko version]]
